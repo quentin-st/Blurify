@@ -1,3 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">"Blurify "</string>
+    <string name="photo_saved_as">Foto sparat som</string>
+    <string name="error_save_photo">Fel vid sparande av foto…</string>
+    <string name="wallpaper_set">Ny bakgrundsbild används.</string>
+    <string name="wallpaper_error">Fel vid tillämpning av bakgrundsbild…</string>
+    <string name="pick_photo">Välj foto</string>
+    <string name="crop">Beskär</string>
+    <string name="rotate">Rotera</string>
+    <string name="set_wallpaper">Ställ in som bakgrundsbild</string>
+    <string name="save">Spara</string>
+    <string name="err_import">Fel vid import av foto…</string>
+    <string name="note">Betygsätt app</string>
+    <string name="note_txt">Om du gillar appen, kan du ta en minut för att betygsätta den på Google Play? Tack.</string>
+    <string name="yes">Ja</string>
+    <string name="no">Nej</string>
+    <string name="notnow">Inte nu</string>
+    <string name="selective_focus">Selektiv fokus</string>
+    <string name="blur_amount">Oskärpegrad</string>
+    <string name="selective_focus_size">Selektiv fokusstorlek</string>
+    <string name="contribute">Bidra</string>
+    <string name="about">Om</string>
+    <string name="contribute_text">Blurify är nu copyleft-fri mjukvara! Bidra på GitHub för att förbättra den.</string>
+    <string name="contribute_go">Öppna på GitHub</string>
+    <string name="version">Version</string>
 </resources>
